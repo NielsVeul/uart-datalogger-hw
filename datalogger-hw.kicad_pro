@@ -433,15 +433,24 @@
         "filename": "mcu.kicad_sch",
         "name": "mcu",
         "uuid": "a2634be5-896d-4e28-8a85-173634ed01c1"
+      },
+      {
+        "filename": "micro_sd.kicad_sch",
+        "name": "micro_sd",
+        "uuid": "a8260520-dfdd-4820-a640-c0f192c6e2fa"
       }
     ],
-    "used_designators": "#PWR1-50,C1-26,D1-10,FB1-3,J1-5,L1,R1-23,U1-6,Y1",
+    "used_designators": "#PWR1-60,C1-31,D1-10,FB1-4,J1-5,L1,R1-30,U1-6,Y1",
     "variants": []
   },
   "sheets": [
     [
       "a0404a87-d37d-4839-9b6d-314b6c7a2c28",
       "io"
+    ],
+    [
+      "a8260520-dfdd-4820-a640-c0f192c6e2fa",
+      "micro_sd"
     ],
     [
       "a2634be5-896d-4e28-8a85-173634ed01c1",
