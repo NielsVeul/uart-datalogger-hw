@@ -1,0 +1,50 @@
+# --- KiCad: per-user state, locks, backups ---
+# Local UI state (visible layers, selection filter, open sheets)
+*.kicad_prl
+# Lock files, present while a file is open
+~*.lck
+# Local history (KiCad keeps its own nested git repo here)
+.history/
+# Automatic backups and autosaves
+*-backups/
+_autosave-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.bck
+*-save.pro
+*-save.kicad_pcb
+*.tmp
+*~
+
+# --- KiCad: caches ---
+fp-info-cache
+*-cache.lib
+*-cache.dcm
+
+# --- Generated outputs (regenerate from the design files) ---
+# Netlists and autorouter exchange files
+*.net
+*.dsn
+*.ses
+# ERC / DRC reports
+*-erc.rpt
+*-drc.rpt
+ERC.rpt
+DRC.rpt
+# Fabrication outputs. Attach these to a release, or remove
+# these lines if you want to commit them.
+gerbers/
+*.gbr
+*.gbrjob
+*.drl
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Keep tracked: *.kicad_pro, *.kicad_sch, *.kicad_pcb, *.kicad_dru,
+# *.kicad_sym, *.kicad_mod, *.kicad_wks, sym-lib-table, fp-lib-table
