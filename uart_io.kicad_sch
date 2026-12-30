@@ -1,0 +1,317 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ee5c3d0c-65bf-4a0e-a2e0-1bc6d332d533")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 19.05 55.88)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "175fb6c6-a2f3-417f-88dd-4048a5baa1a4")
+		(property "Sheetname" "uart3"
+			(at 19.05 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uart1.kicad_sch"
+			(at 19.05 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_OE" input
+			(at 31.75 64.77 0)
+			(uuid "2a99a685-674e-4096-9665-a171b97dcab4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" input
+			(at 31.75 58.42 0)
+			(uuid "226cf8d2-0bd5-407a-81bf-ac027e597632")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" output
+			(at 31.75 60.96 0)
+			(uuid "a08820e6-008f-4071-aa40-2e85e6147db3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/e5fe981f-11a3-4bd8-9300-68d61c68510d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 38.1)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "26e6aced-e984-4f22-bb25-2f1556403203")
+		(property "Sheetname" "uart2"
+			(at 19.05 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uart1.kicad_sch"
+			(at 19.05 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_OE" input
+			(at 31.75 46.99 0)
+			(uuid "7ee6dddc-1151-4a56-b3f7-c092d31d258b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" input
+			(at 31.75 40.64 0)
+			(uuid "68b53460-132b-4213-9429-39d5918887bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" output
+			(at 31.75 43.18 0)
+			(uuid "4a750eb6-5ad9-4ace-963a-98adeb16a674")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/e5fe981f-11a3-4bd8-9300-68d61c68510d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 20.32)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a0a45bbd-2f43-4fc1-a03e-1c271996d93c")
+		(property "Sheetname" "uart1"
+			(at 19.05 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uart1.kicad_sch"
+			(at 19.05 32.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_OE" input
+			(at 31.75 29.21 0)
+			(uuid "f6a03b24-9caa-4ebb-821a-0bda5d19152e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" input
+			(at 31.75 22.86 0)
+			(uuid "e84069d0-8cf1-49d0-a23a-b6bd11ecf7c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" output
+			(at 31.75 25.4 0)
+			(uuid "ef476570-acf2-46d2-8f26-5d0eaf95c2a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/e5fe981f-11a3-4bd8-9300-68d61c68510d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 73.66)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ab503f1e-cef9-4ab4-b059-981e4cf28dec")
+		(property "Sheetname" "uart4"
+			(at 19.05 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "uart1.kicad_sch"
+			(at 19.05 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "UART_OE" input
+			(at 31.75 82.55 0)
+			(uuid "de223bf1-71cb-447c-98bd-506b327fcdb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX" input
+			(at 31.75 76.2 0)
+			(uuid "9a27aa04-8fc9-4526-8061-83a4c1e258bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX" output
+			(at 31.75 78.74 0)
+			(uuid "4bc294cd-2daa-4087-b47f-2b82bb12d606")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/e5fe981f-11a3-4bd8-9300-68d61c68510d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+)
