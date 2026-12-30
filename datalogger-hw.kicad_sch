@@ -3308,6 +3308,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 144.78 144.78)
@@ -3382,6 +3497,12 @@
 		(uuid "6f924d5a-409e-4073-8eac-436dd71c94fc")
 	)
 	(junction
+		(at 189.23 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7aced95a-b3d5-4170-867c-cfb5569642ac")
+	)
+	(junction
 		(at 151.13 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3410,6 +3531,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b00fc156-a554-49fd-a33f-1a92559ab407")
+	)
+	(junction
+		(at 176.53 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b292e7f9-7b98-4959-9cd7-22a94a90c06a")
 	)
 	(junction
 		(at 177.8 154.94)
@@ -3623,7 +3750,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 38.1) (xy 180.34 38.1)
+			(xy 172.72 38.1) (xy 176.53 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3763,6 +3890,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 36.83) (xy 176.53 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52425034-8049-4206-b8f9-9dde3403e80b")
+	)
+	(wire
+		(pts
 			(xy 107.95 121.92) (xy 107.95 123.19)
 		)
 		(stroke
@@ -3783,7 +3920,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 58.42) (xy 170.18 58.42)
+			(xy 175.26 58.42) (xy 191.77 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3863,6 +4000,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 38.1) (xy 180.34 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65d8154c-4d56-4690-95d2-be12a339901b")
+	)
+	(wire
+		(pts
 			(xy 162.56 38.1) (xy 160.02 38.1)
 		)
 		(stroke
@@ -3883,7 +4030,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 58.42) (xy 182.88 58.42)
+			(xy 199.39 58.42) (xy 204.47 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3983,7 +4130,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 63.5) (xy 156.21 63.5)
+			(xy 151.13 63.5) (xy 165.1 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4163,7 +4310,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 139.7) (xy 106.68 139.7)
+			(xy 99.06 139.7) (xy 106.68 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4243,7 +4390,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 142.24) (xy 106.68 142.24)
+			(xy 99.06 142.24) (xy 106.68 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4263,7 +4410,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 63.5) (xy 170.18 63.5)
+			(xy 175.26 63.5) (xy 191.77 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4273,7 +4420,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 58.42) (xy 156.21 58.42)
+			(xy 151.13 58.42) (xy 165.1 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4433,7 +4580,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 63.5) (xy 182.88 63.5)
+			(xy 199.39 63.5) (xy 204.47 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4531,29 +4678,49 @@
 		)
 		(uuid "fee6eefb-3775-4ffe-b823-bd9f4c005c13")
 	)
-	(label "LOG_UART_RX"
-		(at 88.9 139.7 0)
+	(label "USB1_DN"
+		(at 156.21 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "932bb2b2-e772-4977-89ef-146b69b1654c")
+		(uuid "23794c0d-0e40-4a5a-9191-86ce7e586136")
 	)
-	(label "LOG_UART_TX"
-		(at 88.9 142.24 0)
+	(label "USB1_DP"
+		(at 156.21 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "9b959ec4-e5af-493c-9f67-657d544dc019")
+		(uuid "5514c564-ede8-4a84-86fa-82a970ace109")
+	)
+	(label "USB2_DN"
+		(at 177.8 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1f3e555-085e-4918-a45e-f5e3d2ec0f1c")
+	)
+	(label "USB2_DP"
+		(at 177.8 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e27dcdc9-8a07-431f-a1d4-679810c3661e")
 	)
 	(global_label "USB_DP"
 		(shape bidirectional)
-		(at 182.88 63.5 0)
+		(at 204.47 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4563,7 +4730,7 @@
 		)
 		(uuid "299ea74c-e3ba-4381-9622-5ce9fd5581fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.2941 63.5 0)
+			(at 215.8841 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,6 +4739,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LOG_UART_RX"
+		(shape output)
+		(at 99.06 139.7 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6aa5d5ba-ccea-436b-872f-2e88bc5fb866")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.3748 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -4599,9 +4790,33 @@
 			)
 		)
 	)
+	(global_label "LOG_UART_TX"
+		(shape input)
+		(at 99.06 142.24 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb1c7b14-454a-46bb-9d53-6e23ccdbc302")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.6772 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB_DN"
 		(shape bidirectional)
-		(at 182.88 58.42 0)
+		(at 204.47 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4611,7 +4826,7 @@
 		)
 		(uuid "c794b676-1ff3-48a0-9d49-38b9f2bd2ca6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.3546 58.42 0)
+			(at 215.9446 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4860,7 +5075,7 @@
 	)
 	(symbol
 		(lib_id "nv_choke:DLW21HN900SQ2L")
-		(at 161.29 60.96 0)
+		(at 170.18 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4870,7 +5085,7 @@
 		(dnp no)
 		(uuid "12bf7774-42e2-4078-b20d-d9472d56c664")
 		(property "Reference" "L1"
-			(at 161.29 57.15 0)
+			(at 170.18 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4880,7 +5095,7 @@
 			)
 		)
 		(property "Value" "DLW21HN900SQ2L"
-			(at 161.29 65.024 0)
+			(at 170.18 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4890,7 +5105,7 @@
 			)
 		)
 		(property "Footprint" "nv_choke:DLW21HN900SQ2L"
-			(at 161.29 60.96 0)
+			(at 170.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4901,7 +5116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 60.96 0)
+			(at 170.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4912,7 +5127,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 161.29 60.96 0)
+			(at 170.18 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5824,7 +6039,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173.99 58.42 90)
+		(at 195.58 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5834,7 +6049,7 @@
 		(dnp no)
 		(uuid "47aa47ef-5163-476e-8c87-4ad830e6fbd3")
 		(property "Reference" "R28"
-			(at 168.91 57.404 90)
+			(at 190.5 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5844,7 +6059,7 @@
 			)
 		)
 		(property "Value" "22E"
-			(at 178.816 57.404 90)
+			(at 200.406 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5854,7 +6069,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 173.99 60.198 90)
+			(at 195.58 60.198 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5865,7 +6080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 58.42 0)
+			(at 195.58 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5876,7 +6091,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 173.99 58.42 0)
+			(at 195.58 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5977,6 +6192,84 @@
 			(project "datalogger-hw"
 				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
 					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 176.53 36.83 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "522c30a2-f4a0-4611-a392-d07072563a26")
+		(property "Reference" "#FLG01"
+			(at 176.53 34.925 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 176.53 33.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 176.53 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97316f2b-7981-4c1e-8363-b95be8781177")
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -6396,7 +6689,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 173.99 63.5 90)
+		(at 195.58 63.5 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6406,7 +6699,7 @@
 		(dnp no)
 		(uuid "73dce85d-acb8-4a4a-8b14-91df03955aeb")
 		(property "Reference" "R29"
-			(at 168.91 62.484 90)
+			(at 190.5 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6416,7 +6709,7 @@
 			)
 		)
 		(property "Value" "22E"
-			(at 178.816 62.484 90)
+			(at 200.406 62.484 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6426,7 +6719,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 173.99 65.278 90)
+			(at 195.58 65.278 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,7 +6730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 63.5 0)
+			(at 195.58 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6448,7 +6741,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 173.99 63.5 0)
+			(at 195.58 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6468,6 +6761,83 @@
 			(project "datalogger-hw"
 				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84b34082-a835-4c6e-8e9a-2eef31989329")
+		(property "Reference" "#PWR062"
+			(at 109.22 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ebd1d89-cd27-4e62-90d4-8146b4eec97f")
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -6715,6 +7085,161 @@
 			(project "datalogger-hw"
 				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 109.22 85.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97b632a1-cf89-40bf-b672-cb0b093ef043")
+		(property "Reference" "#FLG03"
+			(at 109.22 83.185 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 109.22 81.534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 109.22 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d1a3124-1859-4ee1-8a72-3a4a066644b8")
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 189.23 154.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b827f60-3d70-49eb-a21d-0d362b8cdc25")
+		(property "Reference" "#FLG02"
+			(at 189.23 156.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 189.23 158.496 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 189.23 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc204143-43eb-4061-a40b-2d7c2aea6837")
+		)
+		(instances
+			(project "datalogger-hw"
+				(path "/a0404a87-d37d-4839-9b6d-314b6c7a2c28"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
