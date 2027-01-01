@@ -5095,7 +5095,7 @@
 			)
 		)
 		(property "Value" "DLW21HN900SQ2L"
-			(at 154.94 65.024 0)
+			(at 154.94 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6846,6 +6846,7 @@
 	(symbol
 		(lib_id "Power_Protection:WE-TVS-82400102")
 		(at 127 60.96 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6855,7 +6856,7 @@
 		(dnp no)
 		(uuid "9004a816-2e60-4b91-9642-364702e93dc6")
 		(property "Reference" "D4"
-			(at 122.936 52.324 0)
+			(at 127 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6865,7 +6866,7 @@
 			)
 		)
 		(property "Value" "WE-TVS-82400102"
-			(at 127 54.356 0)
+			(at 127.762 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6875,7 +6876,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 127 66.04 0)
+			(at 127 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6886,7 +6887,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/82400102.pdf"
-			(at 127 67.31 0)
+			(at 127 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
